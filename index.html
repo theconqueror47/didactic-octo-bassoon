@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Creative Blenda Agency</title>
+  <title>Prodige+ | Accompagner. Connecter. Propulser.</title>
+  <meta name="description" content="Prodige+ est une plateforme d'influence dédiée à la jeunesse des Maritimes. Nous créons des espaces, des opportunités et des connexions pour t'aider à grandir et à impacter ta génération." />
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
 </head>
 <body>
 
@@ -13,42 +15,17 @@
   <nav class="navbar">
     <div class="container nav-inner">
       <a href="#" class="logo">
-        <svg width="160" height="44" viewBox="0 0 320 88" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- "Cre" -->
-          <text x="0" y="40" font-family="Inter, sans-serif" font-weight="900" font-size="42" fill="#111">Cre</text>
-          <!-- Pen nib replacing "a" -->
-          <g transform="translate(78, 8)">
-            <polygon points="9,0 18,28 9,22 0,28" fill="#0CBFB8"/>
-            <rect x="6" y="28" width="6" height="8" fill="#0CBFB8"/>
-          </g>
-          <!-- "t" with asterisk above -->
-          <text x="100" y="40" font-family="Inter, sans-serif" font-weight="900" font-size="42" fill="#111">t</text>
-          <!-- Asterisk above "t" -->
-          <text x="101" y="10" font-family="Inter, sans-serif" font-weight="900" font-size="18" fill="#0CBFB8">✳</text>
-          <!-- "ive" -->
-          <text x="116" y="40" font-family="Inter, sans-serif" font-weight="900" font-size="42" fill="#111">ive</text>
-
-          <!-- "Bl" -->
-          <text x="0" y="82" font-family="Inter, sans-serif" font-weight="900" font-size="42" fill="#111">Bl</text>
-          <!-- Vertical bar replacing "e" -->
-          <rect x="54" y="54" width="6" height="30" fill="#0CBFB8"/>
-          <!-- "nda." -->
-          <text x="62" y="82" font-family="Inter, sans-serif" font-weight="900" font-size="42" fill="#111">nda.</text>
-          <!-- AGENCY -->
-          <text x="130" y="88" font-family="Inter, sans-serif" font-weight="500" font-size="11" fill="#111" letter-spacing="3">AGENCY</text>
-        </svg>
+        <span class="logo-word">PRODIGE<span class="logo-plus">+</span></span>
+        <span class="logo-tagline">ACCOMPAGNER. CONNECTER. PROPULSER.</span>
       </a>
       <ul class="nav-links">
-        <li><a href="#" class="active">Home</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#projects">Project</a></li>
-        <li><a href="#about">About Us</a></li>
+        <li><a href="#piliers">Nos piliers</a></li>
+        <li><a href="#communaute">Communauté</a></li>
+        <li><a href="#benevole">Bénévolat</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
-      <div class="nav-cta">
-        <a href="#pricing" class="btn btn-outline">Get Started</a>
-        <a href="#contact" class="btn btn-primary">Let's Talk</a>
-      </div>
-      <button class="hamburger" id="hamburger">&#9776;</button>
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu">&#9776;</button>
     </div>
   </nav>
 
@@ -56,339 +33,130 @@
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-text">
-        <p class="hero-since">ESTABLISHED 2011</p>
-        <h1>We Are <span class="teal">Creative</span><br/>Digital Agency</h1>
-        <p class="hero-desc">We are a creative agency that specializes in web design, SEO, social media management. Our experienced team works closely with clients to develop customized solutions that meet their specific needs.</p>
-        <div class="hero-stats">
-          <div class="stat">
-            <span class="stat-num">12 <sup>+</sup></span>
-            <span class="stat-label">Years of<br/>Experience</span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">83k <sup>+</sup></span>
-            <span class="stat-label">Completed<br/>Clients</span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">4.2k <sup>+</sup></span>
-            <span class="stat-label">Funded<br/>Management</span>
-          </div>
+        <p class="hero-eyebrow">BIENVENUE CHEZ PRODIGE+</p>
+        <h1>Accompagner.<br/>Connecter.<br/>Propulser.<span class="plus">+</span></h1>
+        <p class="hero-desc">Prodige+ est une plateforme d'influence dédiée à la jeunesse des Maritimes. Nous créons des espaces, des opportunités et des connexions pour t'aider à grandir et à impacter ta génération.</p>
+        <div class="hero-actions">
+          <a href="#communaute" class="btn btn-primary">
+            <span class="btn-icon">&#128101;</span> Rejoindre la communauté
+          </a>
+          <a href="#benevole" class="btn btn-outline">
+            <span class="btn-icon">&#9825;</span> Devenir bénévole
+          </a>
         </div>
       </div>
       <div class="hero-image">
         <div class="hero-img-wrap">
-          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80" alt="Creative team" />
-          <div class="play-btn">&#9654;</div>
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900&q=80" alt="Groupe de jeunes qui discutent sur un campus" />
         </div>
       </div>
     </div>
+    <div class="hero-wave"></div>
   </section>
 
-  <!-- CLIENTS -->
-  <section class="clients">
-    <div class="container clients-inner">
-      <span class="clients-label">Our Partners</span>
-      <div class="clients-logos">
-        <span class="client-logo">&#9835; Spotify</span>
-        <span class="client-logo">&#11036; Microsoft</span>
-        <span class="client-logo">&#9675; Google</span>
-        <span class="client-logo">&#9654; YouTube</span>
-        <span class="client-logo">&#9670; Discord</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="container about-inner">
-      <div class="about-image">
-        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80" alt="Team working" />
-      </div>
-      <div class="about-text">
-        <p class="section-tag">ABOUT US</p>
-        <h2>Why You Should<br/>Choose <span class="teal">Creative Blenda</span></h2>
-        <p>We are a digital agency that specializes in web design, SEO, social media management. Our experienced team works closely with clients to develop customized solutions that meet their specific needs.</p>
-        <a href="#" class="learn-more">Learn More &rarr;</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section class="services" id="services">
+  <!-- 4 PILIERS -->
+  <section class="piliers" id="piliers">
     <div class="container">
-      <div class="services-header">
-        <div class="services-left">
-          <p class="section-tag">OUR SERVICE</p>
-          <h2>What Services<br/>We're Offering</h2>
+      <p class="section-tag center">NOS 4 PILIERS D'ACTION</p>
+      <div class="piliers-grid">
+        <div class="pilier-card">
+          <div class="pilier-icon">&#128172;</div>
+          <h3>Cercles de discussion</h3>
+          <p>Des espaces sécuritaires pour partager, échanger, se soutenir et grandir ensemble.</p>
+          <a href="#" class="learn-more">En savoir plus &rarr;</a>
         </div>
-        <div class="services-right">
-          <p>We offer services that can help businesses improve their visibility and business reputation online, expand market reach, and increase revenue through effective digital strategies, following are the services we provide.</p>
+        <div class="pilier-card">
+          <div class="pilier-icon">&#127891;</div>
+          <h3>Workshops</h3>
+          <p>Des formations pratiques pour développer tes compétences et passer à l'action.</p>
+          <a href="#" class="learn-more">En savoir plus &rarr;</a>
         </div>
-      </div>
-      <div class="services-list">
-        <div class="service-item active" onclick="toggleService(this)">
-          <div class="service-header">
-            <span class="service-title">Branding</span>
-            <span class="service-arrow">&#8594;</span>
-          </div>
-          <div class="service-body">
-            <p>We create strong brand identities that resonate with your target audience and set you apart from the competition.</p>
-            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&q=80" alt="Branding" />
-          </div>
+        <div class="pilier-card">
+          <div class="pilier-icon">&#129309;</div>
+          <h3>Réseautage</h3>
+          <p>Des connexions qui ouvrent des portes et créent des opportunités.</p>
+          <a href="#" class="learn-more">En savoir plus &rarr;</a>
         </div>
-        <div class="service-item" onclick="toggleService(this)">
-          <div class="service-header">
-            <span class="service-title">Development</span>
-            <span class="service-arrow">&#8594;</span>
-          </div>
-          <div class="service-body">
-            <p>We build fast, scalable, and reliable web applications tailored to your business needs.</p>
-            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80" alt="Development" />
-          </div>
-        </div>
-        <div class="service-item" onclick="toggleService(this)">
-          <div class="service-header">
-            <span class="service-title">UI/UX Design</span>
-            <span class="service-arrow">&#8594;</span>
-          </div>
-          <div class="service-body">
-            <p>UI/UX design is designing digital interfaces for great user experience — intuitive, elegant, and user-centered.</p>
-            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=400&q=80" alt="UI/UX" />
-          </div>
-        </div>
-        <div class="service-item" onclick="toggleService(this)">
-          <div class="service-header">
-            <span class="service-title">Graphic Design</span>
-            <span class="service-arrow">&#8594;</span>
-          </div>
-          <div class="service-body">
-            <p>From logos to marketing materials, we design visuals that communicate your brand story effectively.</p>
-            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=400&q=80" alt="Graphic Design" />
-          </div>
-        </div>
-        <div class="service-item" onclick="toggleService(this)">
-          <div class="service-header">
-            <span class="service-title">SEO</span>
-            <span class="service-arrow">&#8594;</span>
-          </div>
-          <div class="service-body">
-            <p>We optimize your online presence to rank higher on search engines and drive organic traffic to your business.</p>
-            <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=400&q=80" alt="SEO" />
-          </div>
+        <div class="pilier-card">
+          <div class="pilier-icon">&#128189;</div>
+          <h3>Accompagnement des nouveaux arrivants</h3>
+          <p>Un soutien humain et personnalisé pour faciliter ton intégration et ton succès.</p>
+          <a href="#" class="learn-more">En savoir plus &rarr;</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- HOW WE WORK -->
-  <section class="how-we-work">
+  <!-- TU N'ES PAS SEUL -->
+  <section class="communaute" id="communaute">
+    <div class="container communaute-inner">
+      <div class="communaute-image">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80" alt="Groupe d'amis souriants" />
+      </div>
+      <div class="communaute-text">
+        <p class="section-tag">REJOINS LA COMMUNAUTÉ</p>
+        <h2>Tu n'es pas seul.</h2>
+        <p>Que tu sois étudiant, jeune professionnel ou nouvel arrivant, Prodige+ t'accueille tel que tu es et t'accompagne vers ton plein potentiel.</p>
+        <ul class="check-list">
+          <li>Une communauté bienveillante</li>
+          <li>Des activités inspirantes</li>
+          <li>Du leadership et de l'influence</li>
+          <li>Des liens qui durent</li>
+        </ul>
+        <a href="#" class="btn btn-primary">
+          <span class="btn-icon">&#128101;</span> Rejoindre la communauté
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVENIR BENEVOLE -->
+  <section class="benevole" id="benevole">
+    <div class="container benevole-inner">
+      <div class="benevole-image">
+        <img src="https://images.unsplash.com/photo-1593113646773-028c64a8f1b8?w=700&q=80" alt="Équipe de bénévoles Prodige+" />
+      </div>
+      <div class="benevole-text">
+        <p class="section-tag light">DEVENIR BÉNÉVOLE</p>
+        <h2>Fais la différence.</h2>
+        <p>Ton temps et tes talents peuvent transformer des vies. Deviens bénévole et aide-nous à accompagner, connecter et propulser encore plus de jeunes.</p>
+        <ul class="check-list light">
+          <li>Contribue à des projets porteurs de sens</li>
+          <li>Développe ton expérience et ton réseau</li>
+          <li>Vis une aventure humaine enrichissante</li>
+        </ul>
+      </div>
+      <a href="#" class="btn btn-outline benevole-btn">
+        <span class="btn-icon">&#9825;</span> Devenir bénévole
+      </a>
+      <span class="benevole-plus">+</span>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="impact" id="impact">
     <div class="container">
-      <div class="hww-header">
-        <div>
-          <p class="section-tag">HERE ARE THE STEPS</p>
-          <h2>How do We <span class="teal">Work?</span></h2>
+      <p class="section-tag center">NOTRE IMPACT</p>
+      <div class="impact-grid">
+        <div class="impact-stat">
+          <div class="impact-icon">&#128101;</div>
+          <div class="impact-num">500<span class="plus">+</span></div>
+          <p>Jeunes accompagnés</p>
         </div>
-        <p class="hww-desc">We have a structured work process to ensure that the projects we produce are always of the highest quality and meet your needs. Here are some common stages in the work process that we offer.</p>
-      </div>
-      <div class="hww-steps">
-        <div class="step">
-          <div class="step-icon teal-icon">&#128203;</div>
-          <h3>Briefing</h3>
-          <p>Gaining a thorough understanding of the client's goals, needs, and budget.</p>
+        <div class="impact-stat">
+          <div class="impact-icon">&#127891;</div>
+          <div class="impact-num">50<span class="plus">+</span></div>
+          <p>Ateliers et formations</p>
         </div>
-        <div class="step-connector"></div>
-        <div class="step">
-          <div class="step-icon outline-icon">&#128161;</div>
-          <h3>Idea</h3>
-          <p>Generating ideas through brainstorming, research, and creative exploration.</p>
+        <div class="impact-stat">
+          <div class="impact-icon">&#129309;</div>
+          <div class="impact-num">100<span class="plus">+</span></div>
+          <p>Partenaires engagés</p>
         </div>
-        <div class="step-connector"></div>
-        <div class="step">
-          <div class="step-icon teal-icon">&#9881;</div>
-          <h3>Processing</h3>
-          <p>Turning conceptual ideas into realistic and market-ready concepts.</p>
-        </div>
-        <div class="step-connector"></div>
-        <div class="step">
-          <div class="step-icon outline-icon">&#10003;</div>
-          <h3>Finishing</h3>
-          <p>Polishing the product or result until it reaches the best quality standard.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="projects" id="projects">
-    <div class="container">
-      <div class="projects-header">
-        <div>
-          <p class="section-tag">OUR PROJECTS</p>
-          <h2>Discover Our<br/><span class="teal">Selected Projects</span></h2>
-        </div>
-        <div class="projects-header-right">
-          <p>We provide digital marketing services to help clients increase their visibility and reach their target audience more effectively. Some of the work that has been completed includes:</p>
-          <a href="#" class="discover-more">Discover More &rarr;</a>
-        </div>
-      </div>
-      <div class="projects-grid">
-        <div class="project-card">
-          <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=400&q=80" alt="Finance Mobile App" />
-          <div class="project-info">
-            <h3>Finance Mobile App</h3>
-            <p>We are a digital agency that specializes in web design, SEO, social media.</p>
-          </div>
-        </div>
-        <div class="project-card">
-          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&q=80" alt="E-learning Dashboard" />
-          <div class="project-info">
-            <h3>E-learning Dashboard</h3>
-            <p>We are a digital agency that specializes in web design, SEO, social media.</p>
-          </div>
-        </div>
-        <div class="project-card">
-          <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=400&q=80" alt="Landing Page" />
-          <div class="project-info">
-            <h3>Landing Page</h3>
-            <p>We are a digital agency that specializes in web design, SEO, social media.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRICING -->
-  <section class="pricing" id="pricing">
-    <div class="container">
-      <p class="section-tag center">PRICING PLAN</p>
-      <h2 class="center">Choose Your <span class="teal">Package</span></h2>
-      <p class="pricing-sub center">We offer prices tailored to your needs. We offer package pricing or campaign pricing, depending on the digital marketing service you want.</p>
-      <div class="pricing-cards">
-        <div class="pricing-card">
-          <p class="plan-name">Basic</p>
-          <div class="plan-price">$80 <span>/mo</span></div>
-          <p class="plan-desc">We are a digital agency that specializes in web design SEO and social media management.</p>
-          <ul class="plan-features">
-            <li>&#10003; Basic SEO optimization</li>
-            <li>&#10003; Blog management</li>
-            <li>&#10003; Brand Consultation</li>
-            <li>&#10003; Email campaigns</li>
-          </ul>
-          <a href="#" class="btn btn-outline-dark">Choose Plan</a>
-        </div>
-        <div class="pricing-card featured">
-          <p class="plan-name">Advance</p>
-          <div class="plan-price">$299 <span>/mo</span></div>
-          <p class="plan-desc">We are a digital agency that specializes in web design, SEO, social media management.</p>
-          <ul class="plan-features">
-            <li>&#10003; Everything in Basic Plan</li>
-            <li>&#10003; Advanced website development</li>
-            <li>&#10003; E-commerce management</li>
-            <li>&#10003; Google ads manager</li>
-            <li>&#10003; Marketing analytics and reporting</li>
-          </ul>
-          <a href="#" class="btn btn-primary">Choose Plan</a>
-        </div>
-        <div class="pricing-card">
-          <p class="plan-name">Premium</p>
-          <div class="plan-price">$349 <span>/mo</span></div>
-          <p class="plan-desc">We are a digital agency that specializes in web design, SEO, social media management.</p>
-          <ul class="plan-features">
-            <li>&#10003; Everything in Advanced</li>
-            <li>&#10003; Advanced website development</li>
-            <li>&#10003; E-commerce management</li>
-            <li>&#10003; Influencer marketing campaigns</li>
-            <li>&#10003; Branding and consulting</li>
-          </ul>
-          <a href="#" class="btn btn-outline-dark">Choose Plan</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="testimonials">
-    <div class="container">
-      <div class="testimonials-header">
-        <div>
-          <p class="section-tag">TESTIMONIAL</p>
-          <h2>What People <span class="teal">Says</span><br/>About us</h2>
-        </div>
-        <p>We are a digital agency that specializes in web design, SEO, social media management. Our experienced team works closely with clients to develop customized solutions that meet their specific needs.</p>
-      </div>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <p class="quote-mark">&ldquo;&rdquo;</p>
-          <p class="quote-text">The agency helped me build a successful marketing campaign for my product.</p>
-          <div class="testimonial-author">
-            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&q=80" alt="Zakhir Hossen" />
-            <div>
-              <strong>Zakhir Hossen</strong>
-              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <p class="quote-mark">&ldquo;&rdquo;</p>
-          <p class="quote-text">I highly recommend this agency for all your digital marketing needs. They are very skilled and experienced.</p>
-          <div class="testimonial-author">
-            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&q=80" alt="Brooklyn Simmons" />
-            <div>
-              <strong>Brooklyn Simmons</strong>
-              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <p class="quote-mark">&ldquo;&rdquo;</p>
-          <p class="quote-text">I'm very happy with the website design that was created. It looks very professional and very appealing to the eyes.</p>
-          <div class="testimonial-author">
-            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&q=80" alt="Jenny Wilson" />
-            <div>
-              <strong>Jenny Wilson</strong>
-              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="testimonial-dots">
-        <span class="dot active"></span>
-        <span class="dot"></span>
-        <span class="dot"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="faq">
-    <div class="container faq-inner">
-      <h2>Frequently Asked Questions</h2>
-      <div class="faq-list">
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>What is Creative Blenda?</span>
-            <span class="faq-icon">&#8744;</span>
-          </div>
-        </div>
-        <div class="faq-item open">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>What benefits can be provided by a Creative Blenda agency?</span>
-            <span class="faq-icon">&#8743;</span>
-          </div>
-          <div class="faq-answer">
-            Creative Blenda can help increase your business online presence, expand reach, increase website traffic, increase brand engagement, and increase conversions and sales.
-          </div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>How long does it take to complete a project with Creative Blenda?</span>
-            <span class="faq-icon">&#8744;</span>
-          </div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>What to do if you are not satisfied with the work of the Creative Blenda?</span>
-            <span class="faq-icon">&#8744;</span>
-          </div>
+        <div class="impact-stat">
+          <div class="impact-icon">&#9825;</div>
+          <div class="impact-num">1000<span class="plus">+</span></div>
+          <p>Vies impactées</p>
         </div>
       </div>
     </div>
@@ -397,8 +165,39 @@
   <!-- CTA -->
   <section class="cta" id="contact">
     <div class="container cta-inner">
-      <h2>Let's Make Something<br/>Together</h2>
-      <a href="#" class="btn btn-primary">Get Started</a>
+      <div class="cta-text">
+        <h2>Prêt à faire partie<br/>du mouvement ?</h2>
+        <p>Rejoins Prodige+ aujourd'hui et commence ton parcours vers l'impact et le succès.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-primary">
+          <span class="btn-icon">&#128101;</span> Rejoindre la communauté
+        </a>
+        <a href="#" class="btn btn-outline">
+          <span class="btn-icon">&#9825;</span> Devenir bénévole
+        </a>
+      </div>
+      <div class="cta-qr">
+        <div class="qr-box" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="72" height="72">
+            <rect width="100" height="100" fill="#fff"/>
+            <g fill="#0a1440">
+              <rect x="8" y="8" width="24" height="24"/><rect x="14" y="14" width="12" height="12" fill="#fff"/>
+              <rect x="68" y="8" width="24" height="24"/><rect x="74" y="14" width="12" height="12" fill="#fff"/>
+              <rect x="8" y="68" width="24" height="24"/><rect x="14" y="74" width="12" height="12" fill="#fff"/>
+              <rect x="40" y="8" width="6" height="6"/><rect x="50" y="8" width="6" height="6"/>
+              <rect x="40" y="20" width="6" height="6"/><rect x="56" y="20" width="6" height="6"/>
+              <rect x="40" y="40" width="6" height="6"/><rect x="50" y="40" width="6" height="6"/><rect x="60" y="40" width="6" height="6"/>
+              <rect x="70" y="46" width="6" height="6"/><rect x="80" y="46" width="6" height="6"/>
+              <rect x="40" y="56" width="6" height="6"/><rect x="60" y="56" width="6" height="6"/>
+              <rect x="40" y="70" width="6" height="6"/><rect x="50" y="80" width="6" height="6"/>
+              <rect x="60" y="70" width="6" height="6"/><rect x="70" y="80" width="6" height="6"/>
+              <rect x="80" y="70" width="6" height="6"/><rect x="86" y="60" width="6" height="6"/>
+            </g>
+          </svg>
+        </div>
+        <p>Scanne le code QR<br/>pour t'inscrire maintenant !</p>
+      </div>
     </div>
   </section>
 
@@ -407,57 +206,45 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a href="#" class="logo logo-white">
-          <svg width="130" height="36" viewBox="0 0 260 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <text x="0" y="32" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#fff">Cre</text>
-            <g transform="translate(63, 6)">
-              <polygon points="7,0 14,22 7,18 0,22" fill="#0CBFB8"/>
-              <rect x="4.5" y="22" width="5" height="6" fill="#0CBFB8"/>
-            </g>
-            <text x="80" y="32" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#fff">t</text>
-            <text x="81" y="8" font-family="Inter, sans-serif" font-weight="900" font-size="14" fill="#0CBFB8">✳</text>
-            <text x="95" y="32" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#fff">ive</text>
-            <text x="0" y="66" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#fff">Bl</text>
-            <rect x="44" y="43" width="5" height="25" fill="#0CBFB8"/>
-            <text x="51" y="66" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#fff">nda.</text>
-            <text x="106" y="72" font-family="Inter, sans-serif" font-weight="500" font-size="9" fill="#fff" letter-spacing="2.5">AGENCY</text>
-          </svg>
+          <span class="logo-word">PRODIGE<span class="logo-plus">+</span></span>
+          <span class="logo-tagline">ACCOMPAGNER. CONNECTER. PROPULSER.</span>
         </a>
-        <p>We are a digital agency that specializes in web design, SEO, and social media management. Our experienced team works to grow your business.</p>
-        <div class="social-links">
-          <a href="#">&#120069;</a>
-          <a href="#">&#105;</a>
-          <a href="#">&#116;</a>
-        </div>
+        <p>Une initiative de Maritimes Youth &amp; Family Impact (MYFI) pour accompagner, connecter et propulser la jeunesse des Maritimes.</p>
       </div>
       <div class="footer-col">
-        <h4>Quick Links</h4>
+        <h4>Liens rapides</h4>
         <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#projects">Project</a></li>
-          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#piliers">Nos programmes</a></li>
+          <li><a href="#">Événements</a></li>
+          <li><a href="#benevole">Devenir bénévole</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Company</h4>
+        <h4>Ressources</h4>
         <ul>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Careers</a></li>
           <li><a href="#">Blog</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Conditions d'utilisation</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Office</h4>
-        <ul>
-          <li>4517 Washington Ave, New Jersey 45252</li>
-          <li>+1 234 567 890</li>
-          <li>hello@creativeblenda.com</li>
-        </ul>
+        <h4>Suivez-nous</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">&#128247;</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="YouTube">&#9654;</a>
+          <a href="#" aria-label="TikTok">&#9835;</a>
+        </div>
+        <p class="footer-contact"><span>&#127760;</span> prodigeplus.ca</p>
+        <p class="footer-contact"><span>&#9993;</span> info@prodigeplus.ca</p>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2024 Creative Blenda Agency. All rights reserved.</p>
+      <p>&copy; 2026 Prodige+. Tous droits réservés.</p>
     </div>
   </footer>
 
